@@ -1,6 +1,33 @@
+const SITE_LOCKED = true; // change to false when ready
+
 // wait for DOM (THIS fixes the white page)
 document.addEventListener("DOMContentLoaded", () => {
 
+  if (SITE_LOCKED) {
+  document.body.innerHTML = `
+    <div style="
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      font-family:Poppins,sans-serif;
+      background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+      color:#333;
+      text-align:center;
+    ">
+      <h1>🔒 Coming Soon</h1>
+      <p>This page is not ready yet 😌</p>
+    </div>
+  `;
+  return;
+}
+
+const password = prompt("Password please 😌");
+if (password !== "love you jaan!") {
+  document.body.innerHTML = "Access denied 😬";
+  throw new Error("Blocked");
+}
   const line1 = document.getElementById("line1");
   const line2 = document.getElementById("line2");
   const question = document.getElementById("question");
