@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
 }
 
 const password = prompt("Password please 😌");
-if (password !== "love you jaan!") {
+if (password !== "love you jaan") {
   document.body.innerHTML = "Access denied 😬";
   throw new Error("Blocked");
 }
@@ -134,4 +134,5 @@ yesBtn.addEventListener("click", () => {
   }, 400);
 
 });
+
 
