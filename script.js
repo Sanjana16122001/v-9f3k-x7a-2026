@@ -1,4 +1,4 @@
-const SITE_LOCKED = true; // change to false when ready
+const SITE_LOCKED = false;
 
 // wait for DOM (THIS fixes the white page)
 document.addEventListener("DOMContentLoaded", () => {
@@ -134,3 +134,4 @@ yesBtn.addEventListener("click", () => {
   }, 400);
 
 });
+
